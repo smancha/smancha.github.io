@@ -1,10 +1,17 @@
-# Memory for Sentence Structures
+# Under review
+## ["Noun memory advantage drives sentence internal primacy and recency at clause boundaries". Mancha, S. & Lau, E. 2026. Submitted to Quarterly Journal of Experimental Psychology.](https://www.psyarxiv.org/preprint/7sycg/v2)
 
-At UMD my qualifying paper (or "888") was written on memory for and priming of clitic climbing in Spanish. There I discovered that, contra many claims in the literature, verbatim recall of exact structures was very accurate, even when a semantically similar alternant was available for production. This led to me researching the details of sentence memory more deeply, and I've managed to learn enough to design and teach an undergraduate seminar on sentence memory and production (see the teaching tab).
+In this article we attempt to replicate some older findings in setence memory, where clauses seemed to demonstrate effects of primacy and recency in immediate recall. We find that when carefully controlling for the placement of nouns, these effects go away. Our takeaway is that clauses might still be "chunks" in serial recall, but serial accuracy measurements are poor fits to internally complex and sequentially redundant representations like sentences.
+
+# Manuscripts & Posters
+## ["Regeneration and Remembering in the Study of Sentence Memory: Evidence from Spanish Pronominal Clitics". Mancha, S. 2025. Manuscript.](https://drive.google.com/file/d/12l8jXjx1ODmWXM0md_g_p3mpgiUKvtQk/view)
+
+My qualifying paper (or "888") at the University of Maryland. This manuscript was written on memory for and priming of clitic climbing constructions in Spanish. Here I discovered that, contra many claims in the literature, verbatim recall of exact structures was very accurate, even when a semantically similar alternant was primed in the recent past. 
 
 
-# Clitic Placement in Spanish (and Brazilian Portuguese)
-I worked a bit on clitic climbing interactions in Spanish-Brazilian Portuguese speakers in undergrad, which lead me to pursue further psycholinguistic questions about clitic climbing. I'm currently working on a project to investigate how speakers plan a climbed clitic in real-time production, inspired by recent approaches to modeling sentence planning with Tree Adjoining Grammars and (the surprising amount of) work using the same types of grammars to formally analyze clitic climbing constructions.
+# Undergraduate work
+## Clitic Placement in Spanish (and Brazilian Portuguese)
+I worked a bit on clitic climbing interactions in bilingual Spanish-Brazilian Portuguese speakers in undergrad, since clitic placement in BP is quite different from that in Spanish. I ran a small immediate sentence repetition experiment and tested how speakers would repair ungrammatically placed clitics in complex predicates.
 
-# A Portrait of the Spanish of Ector County
+## A Portrait of the Spanish of Ector County
 Inspired by the century-long line of scholarship on the Spanish(es) of New Mexico, I took it upon myself to examine the Spanish spoken in my home community in Ector County, TX. This dialectological survey takes a holistic approach, documenting the phonology, lexicon, and morphosyntax of Spanish speakers in Ector County. I’ve also published a short opinion piece (Mancha 2021, Mellon Mays Undergraduate Journal) on the future of the study of Spanish in Texas, looking to further a sociohistorical approach that acknowledges the history of Tejano communities in the state.
