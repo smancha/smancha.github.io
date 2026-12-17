@@ -1,10 +1,10 @@
 # Under review
-## ["Noun memory advantage drives sentence internal primacy and recency at clause boundaries". Mancha, S. & Lau, E. 2026. Submitted to Quarterly Journal of Experimental Psychology.](https://www.psyarxiv.org/preprint/7sycg/v2)
+["*Noun memory advantage drives sentence internal primacy and recency at clause boundaries*". Mancha, S. & Lau, E. 2026. Submitted to Quarterly Journal of Experimental Psychology.](https://www.psyarxiv.org/preprint/7sycg/v2)
 
 In this article we attempt to replicate some older findings in setence memory, where clauses seemed to demonstrate effects of primacy and recency in immediate recall. We find that when carefully controlling for the placement of nouns, these effects go away. Our takeaway is that clauses might still be "chunks" in serial recall, but serial accuracy measurements are poor fits to internally complex and sequentially redundant representations like sentences.
 
 # Manuscripts & Posters
-## ["Regeneration and Remembering in the Study of Sentence Memory: Evidence from Spanish Pronominal Clitics". Mancha, S. 2025. Manuscript.](https://drive.google.com/file/d/12l8jXjx1ODmWXM0md_g_p3mpgiUKvtQk/view)
+["*Regeneration and Remembering in the Study of Sentence Memory: Evidence from Spanish Pronominal Clitics*". Mancha, S. 2025. Manuscript.](https://drive.google.com/file/d/12l8jXjx1ODmWXM0md_g_p3mpgiUKvtQk/view)
 
 My qualifying paper (or "888") at the University of Maryland. This manuscript was written on memory for and priming of clitic climbing constructions in Spanish. Here I discovered that, contra many claims in the literature, verbatim recall of exact structures was very accurate, even when a semantically similar alternant was primed in the recent past. 
 
