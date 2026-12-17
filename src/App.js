@@ -6,6 +6,7 @@ import Home from './components/Home/Home'
 import ResearchInterests from './components/ResearchInterests/ResearchInterests';
 import Projects from './components/Projects/Projects';
 import CV from './components/CV/CV';
+import Teaching from './components/Teaching/Teaching';
 // import Collaborators from './components/Collaborators/Collaborators';
 // import Blogs from './components/Blogs/Blogs';
 // import Blog from './components/Blogs/Blog/Blog';
@@ -43,7 +44,7 @@ const pages = [
 	},
 	{
 		path: "/teaching",
-		element: () => <ComingSoon />
+		element: () => <Teaching />
 	}
 ]
 
